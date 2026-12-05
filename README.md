@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Vijay 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+(MERN);Career+Switcher+%7C+Problem+Solver;Building+Scalable+Web+Apps;Cracking+Data+Structures" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=550&lines=Full-Stack+Developer+(MERN);Freelance+Web+Engineer;Building+Scalable+Web+Apps;Architecture+%26+Performance+Focused" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,32 +13,38 @@
 ---
 
 ### 👨‍💻 About Me
-* 🔄 **The Pivot:** Successfully transitioning from a rigorous analytical background in **Research & Chemistry** to professional **Software Engineering**. I trade test tubes for terminal windows.
-* 🌐 **Architecture First:** I don't just build features; I focus on clean, scalable, and modular folder structures where components and API layers are neatly decoupled.
-* 🧠 **Problem Solving:** Consistently training on Data Structures & Algorithms (DSA) to write clean, time-and-space-optimized logic.
-* 🎯 **The Goal:** Joining a fast-paced tech team where I can ship clean, production-grade JavaScript/React code.
+* 🔄 **Background:** Transitioned from an analytical foundation in **Research & Chemistry** into **Software & Web Engineering** — bringing structured problem-solving to production code.
+* 🌐 **Architecture First:** Focused on clean, modular component architectures, centralized configuration, and decoupled frontend/serverless APIs.
+* 💼 **Freelance & Product Delivery:** Building fast, mobile-first websites and web applications using React, Vite, Tailwind CSS, Cloudflare Pages, and automated serverless email pipelines.
+* 🧠 **Problem Solving:** Regularly sharpening Data Structures & Algorithms (DSA) on LeetCode to write clean, efficient logic.
+* 🎯 **Open To:** Full-Stack engineering roles and select **freelance web development** projects.
 
 ---
 
-### ⚙️ Current Focus & Learning
-* ● **Learning:** System Architecture & Advanced Backend Scalability
+### ⚙️ Current Focus
+* ● **Shipping:** Production web platforms using React, Tailwind CSS, and edge serverless functions
+* ● **Learning:** System Architecture & Backend Scalability
 * ● **Practicing:** Core DSA & Problem Optimization (Striver's Series)
-* ● **Tooling:** Refining workflows using advanced terminal environments
 
 ---
 
 ### 🛠 Tech Stack
 | Domain | Technologies |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Tailwind](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Backend** | ![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Tailwind](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **Backend & Edge** | ![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=Cloudflare&logoColor=white) |
 
 ---
 
 ### 🚀 Featured Projects
 <details>
-  <summary><b>🏟️ Aspirant Arena</b></summary>
-  Productivity & exam-tracking platform built for competitive exam candidates. Features include mock test metrics and syllabus tracking.
+  <summary><b>🎁 Lovmit — Digital Gifting Platform (<a href="https://lovmit.com/">lovmit.com</a>)</b></summary>
+  Interactive digital gifting web application deployed on Cloudflare Pages with edge serverless functions, Resend email integration, and responsive UI architecture.
+</details>
+
+<details>
+  <summary><b>🏟️ Aspirant Arena (<a href="https://aspirantarena.in/">lovmit.com</a>) </b></summary>
+  Productivity &amp; exam-tracking platform built for competitive exam candidates. Features include mock test metrics, user onboarding workflows, and syllabus tracking.
 </details>
 
 <details>
@@ -48,7 +54,7 @@
 
 <details>
   <summary><b>🍔 YumSpot</b></summary>
-  A structural food discovery engine rebuilt from scratch to implement core frontend optimization and external API consumption.
+  A structured food discovery web app rebuilt from scratch focusing on frontend optimization and external API integration.
 </details>
 
 ---
