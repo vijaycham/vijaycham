@@ -43,7 +43,7 @@
 </details>
 
 <details>
-  <summary><b>🏟️ Aspirant Arena (<a href="https://aspirantarena.in/">lovmit.com</a>) </b></summary>
+  <summary><b>🏟️ Aspirant Arena (<a href="https://aspirantarena.in/">aspirantarena.in</a>) </b></summary>
   Productivity &amp; exam-tracking platform built for competitive exam candidates. Features include mock test metrics, user onboarding workflows, and syllabus tracking.
 </details>
 
